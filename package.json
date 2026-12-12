@@ -1,0 +1,23 @@
+{
+  "name": "noel-lumiere-3d",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "build:mobile": "node scripts/build-standalone-html.mjs",
+    "preview": "vite preview",
+    "qa": "node scripts/automated-qa.mjs"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "playwright": "^1.66.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^1.4.0",
+    "three": "^0.187.0"
+  }
+}
